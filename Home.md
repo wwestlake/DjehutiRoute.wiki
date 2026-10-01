@@ -1,13 +1,14 @@
 # DjehutiRoute
 
-DjehutiRoute is an MIT-licensed electronics design and PCB routing research
+DjehutiRoute is a mixed-license electronics design and PCB routing research
 project.
 
 The project has two connected tracks:
 
 - **Djehuti Electronics Lab**: a research electronics design tool for schematic
   capture, component databases, sourcing, simulation backends, instruments, and
-  agent-assisted engineering workflows.
+  agent-assisted engineering workflows. This track is GPL-3.0 because it is the
+  SPICE/Xyce-oriented electronics tool.
 - **DjehutiRoute**: a planned clean-room MIT PCB routing library and demo app
   that can grow toward multi-layer routing and manufacturing-file output.
 
@@ -101,8 +102,20 @@ Longer-term manufacturing outputs:
 Existing GPL autorouters may be studied conceptually, but implementation code
 must remain clean-room MIT.
 
+## Licensing Strategy
+
+The repository is intentionally mixed-license:
+
+- `libs/djehuti_route` and router demos are MIT.
+- `apps/DjehutiElectronicsLab` is GPL-3.0.
+
+The MIT router may be used by the GPL electronics tool, but router code should
+remain independently useful and independently licensed. GPL implementation code
+from existing routers or EDA tools must not be copied into the MIT router.
+
 ## First Useful Wiki Pages To Add
 
+- Licensing
 - Architecture Overview
 - Component Database
 - Parts Sourcing
